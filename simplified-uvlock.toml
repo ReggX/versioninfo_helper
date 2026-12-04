@@ -40,7 +40,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [{ name = "colorama", marker = "sys_platform == 'win32'" }]
 [[package]]
 name = "coverage"
-version = "7.17.5"
+version = "7.18.0"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "dependency-groups"
@@ -53,7 +53,7 @@ version = "0.4.4"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "filelock"
-version = "4.3.1"
+version = "4.3.2"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "flake8"
@@ -89,7 +89,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [{ name = "altgraph" }]
 [[package]]
 name = "markdown2"
-version = "2.5.5"
+version = "2.5.6"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "markupsafe"
@@ -160,7 +160,7 @@ version = "2024.8.26"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "platformdirs"
-version = "4.14.8"
+version = "4.14.9"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "pluggy"
@@ -198,7 +198,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [{ name = "packaging" }]
 [[package]]
 name = "pyrefly"
-version = "1.5.0"
+version = "1.5.1"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "pyright"
@@ -223,7 +223,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [{ name = "coverage" }, { name = "pluggy" }, { name = "pytest" }]
 [[package]]
 name = "python-discovery"
-version = "1.9.7"
+version = "1.9.9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [{ name = "filelock" }]
 [[package]]
@@ -248,7 +248,7 @@ version = "4.16.0"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "uv"
-version = "0.13.10"
+version = "0.13.11"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "versioninfo-helper"
@@ -301,7 +301,7 @@ typecheck = [
 types = [{ name = "types-pyinstaller", specifier = ">=6.17.0.20251127" }]
 [[package]]
 name = "virtualenv"
-version = "21.15.13"
+version = "21.15.14"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
   { name = "distlib" },
