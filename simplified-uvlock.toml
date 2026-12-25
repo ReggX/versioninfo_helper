@@ -19,7 +19,7 @@ version = "0.17.5"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "argcomplete"
-version = "3.9.1"
+version = "3.9.3"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "ast-serialize"
@@ -53,7 +53,7 @@ version = "0.4.5"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "filelock"
-version = "4.6.1"
+version = "4.7.0"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "flake8"
@@ -101,7 +101,7 @@ version = "0.7.0"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "mypy"
-version = "2.4.1"
+version = "2.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
   { name = "ast-serialize" },
@@ -160,7 +160,7 @@ version = "2024.8.26"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "platformdirs"
-version = "4.15.1"
+version = "4.16.0"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "pluggy"
@@ -176,7 +176,7 @@ version = "4.1.0"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "pygments"
-version = "2.21.0"
+version = "2.21.1"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "pyinstaller"
@@ -223,7 +223,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [{ name = "coverage" }, { name = "pluggy" }, { name = "pytest" }]
 [[package]]
 name = "python-discovery"
-version = "1.9.14"
+version = "1.9.15"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [{ name = "filelock" }]
 [[package]]
@@ -232,7 +232,7 @@ version = "0.2.3"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "ruff"
-version = "0.17.7"
+version = "0.17.8"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "setuptools"
@@ -248,7 +248,7 @@ version = "4.16.0"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "uv"
-version = "0.13.15"
+version = "0.14.0"
 source = { registry = "https://pypi.org/simple" }
 [[package]]
 name = "versioninfo-helper"
@@ -301,7 +301,7 @@ typecheck = [
 types = [{ name = "types-pyinstaller", specifier = ">=6.17.0.20251127" }]
 [[package]]
 name = "virtualenv"
-version = "21.18.1"
+version = "21.19.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
   { name = "distlib" },
